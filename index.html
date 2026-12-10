@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="top-bar">
+            <span class="brand">SCI-CALC</span>
+            <button id="angle-toggle" type="button" class="mode-btn">DEG</button>
+        </div>
+
+        <div class="display-screen">
+            <div id="expression-display" class="expression"></div>
+            <input type="text" id="main-display" value="0" readonly>
+        </div>
+
+        <div class="keypad">
+            <!-- Row 1: Trig & Constants -->
+            <button type="button" class="sci" data-action="sin">sin</button>
+            <button type="button" class="sci" data-action="cos">cos</button>
+            <button type="button" class="sci" data-action="tan">tan</button>
+            <button type="button" class="sci" data-value="π">π</button>
+            <button type="button" class="sci" data-value="e">e</button>
+
+            <!-- Row 2: Logs & Powers -->
+            <button type="button" class="sci" data-action="log">log</button>
+            <button type="button" class="sci" data-action="ln">ln</button>
+            <button type="button" class="sci" data-action="sqrt">√</button>
+            <button type="button" class="sci" data-value="^">xʸ</button>
+            <button type="button" class="sci" data-action="fact">n!</button>
+
+            <!-- Row 3: Brackets & Clear -->
+            <button type="button" class="sci" data-value="(">(</button>
+            <button type="button" class="sci" data-value=")">)</button>
+            <button type="button" class="sci" data-value="%">%</button>
+            <button type="button" class="danger" data-action="backspace">DEL</button>
+            <button type="button" class="danger" data-action="clear">AC</button>
+
+            <!-- Row 4: Numbers & Divide -->
+            <button type="button" class="num" data-value="7">7</button>
+            <button type="button" class="num" data-value="8">8</button>
+            <button type="button" class="num" data-value="9">9</button>
+            <button type="button" class="op" data-value="/">÷</button>
+            <button type="button" class="sci" data-action="square">x²</button>
+
+            <!-- Row 5: Numbers & Multiply -->
+            <button type="button" class="num" data-value="4">4</button>
+            <button type="button" class="num" data-value="5">5</button>
+            <button type="button" class="num" data-value="6">6</button>
+            <button type="button" class="op" data-value="*">×</button>
+            <button type="button" class="sci" data-action="inv">1/x</button>
+
+            <!-- Row 6: Numbers & Subtract -->
+            <button type="button" class="num" data-value="1">1</button>
+            <button type="button" class="num" data-value="2">2</button>
+            <button type="button" class="num" data-value="3">3</button>
+            <button type="button" class="op" data-value="-">−</button>
+            <button type="button" class="sci" data-action="negate">±</button>
+
+            <!-- Row 7: Zero, Decimal, Add & Equals -->
+            <button type="button" class="num" data-value="0">0</button>
+            <button type="button" class="num" data-value=".">.</button>
+            <button type="button" class="op" data-value="+">+</button>
+            <button type="button" class="equals span-2" data-action="calculate">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
